@@ -16,7 +16,8 @@
 | メモリ（iOS） | < 150MB | < 200MB |
 | メモリ（Android） | < 100MB | < 150MB |
 | メモリ（Flutter） | < 120MB | < 180MB |
-| フレームレート | 60fps | 最低 30fps |
+| フレームレート | 60fps（16.6ms/frame） | 最低 30fps |
+| 画面遷移アニメーション | 60fps 維持 | Jank なし |
 | Jank（フレーム落ち）率 | < 1% | < 5% |
 
 ## 2. バッテリー消費の主要因と対策
@@ -37,6 +38,7 @@
 - 重い処理はメインスレッドで行わず、`compute` / Isolate を使う
 - `dispose()` で Stream の購読、Timer、Controller、Listener をすべて解放する
 - 非同期コールバックの中では `mounted` を確認してから `setState` する
+- `GlobalKey` の使用は必要最小限にする（Widget ツリーの外から参照を持ち続けるとリークする）
 - バックグラウンドの定期処理は、OS の仕組み（iOS: BGTaskScheduler、Android: WorkManager）を使い、ネットワーク接続とバッテリー残量の条件を付ける
 
 ---

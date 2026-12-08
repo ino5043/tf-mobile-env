@@ -35,7 +35,7 @@ Domain Layer はフレームワークに依存しない（`package:flutter/...` 
 | UseCase | 1 UseCase = 1 ビジネスロジック。Domain Layer に置く。取得・作成・取消を1クラスにまとめない |
 | Repository | インターフェースは Domain Layer、実装は Data Layer。Remote と Local のデータソースを抽象化する |
 | DTO と Entity | 分離し、Mapper で変換する。DTO を Presentation に渡さない |
-| 状態管理 | Event → BLoC → State の単方向データフロー。パターン（BLoC / Riverpod / MVVM）はプロジェクト内で統一する |
+| 状態管理 | 単方向データフローにする（BLoC なら Event → BLoC → State）。パターン（BLoC / Riverpod / MVVM）はプロジェクト内で統一する |
 
 ---
 
@@ -60,5 +60,5 @@ Domain Layer はフレームワークに依存しない（`package:flutter/...` 
 - [ ] Domain Layer に import 'package:flutter/...' 等がないか
 - [ ] UseCase が複数のビジネスロジックを混在させていないか
 - [ ] DTO と Entity が適切に分離されているか（Mapper が存在するか）
-- [ ] ディレクトリ構成がテンプレートに従っているか
+- [ ] ディレクトリ構成がテンプレートに従っているか（テンプレートは `mobile-architecture-patterns` スキルの `examples.md` 8 節）
 - [ ] 状態管理パターン（BLoC / Riverpod / MVVM）が統一されているか
