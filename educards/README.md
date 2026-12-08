@@ -142,7 +142,7 @@ EF  = max(EF', 1.3)
 | Rule | accessibility | Semantics, タッチターゲット |
 | Rule | battery-performance | const, ListView.builder |
 | Rule | mobile-testing | テストピラミッド |
-| Rule | store-guidelines | Privacy Manifest |
+| Skill | store-submission（store-guidelines.md） | Privacy Manifest |
 | Skill | app-scaffold | プロジェクトテンプレート |
 | Skill | state-management | BLoC パターン |
 | Skill | deeplink-setup | GoRouter ディープリンク |

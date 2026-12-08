@@ -444,3 +444,5 @@ lib/
 - `~/.claude/rules/object-oriented.md`
 - `~/.claude/rules/tradeoffs.md`
 - `~/.claude/rules/adr.md`
+- `~/.claude/skills/mobile-architecture-patterns/examples.md`（レイヤー、UseCase、Repository、状態管理のコード例）
+- `~/.claude/skills/mobile-offline-sync/examples.md`（キャッシュ戦略、同期キューのコード例）

@@ -453,3 +453,5 @@ adb shell am start -n com.google.android.apps.accessibility.auditor/.ui.MainActi
 - [WCAG 2.1](https://www.w3.org/TR/WCAG21/)
 - [Flutter Accessibility](https://docs.flutter.dev/accessibility-and-internationalization/accessibility)
 - `~/.claude/rules/frontend-ui.md`
+- `~/.claude/skills/mobile-accessibility/examples.md`（Semantics、コントラスト、タッチターゲットのコード例）
+- `~/.claude/skills/mobile-responsive-layout/examples.md`（ブレークポイント、Adaptive レイアウトのコード例）

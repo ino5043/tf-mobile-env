@@ -8,6 +8,8 @@ App Store と Google Play のストアガイドライン準拠チェックを実
 
 ---
 
+判定の根拠になるストアガイドラインの要点（App Store Review Guidelines、Google Play Developer Policy、よくあるリジェクト理由、提出前チェック）は、`~/.claude/skills/store-submission/store-guidelines.md` にある。チェックの前に読む。
+
 ## 実行手順
 
 ### 1. iOS チェック (Info.plist / Xcode 設定)

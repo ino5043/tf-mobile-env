@@ -642,3 +642,5 @@ void main() {
 - [Flutter FFI](https://docs.flutter.dev/platform-integration/android/c-interop)
 - `~/.claude/rules/error-handling.md`
 - `~/.claude/rules/reliability.md`
+- `~/.claude/skills/mobile-security-patterns/examples.md`（Keychain / Keystore、証明書ピンニングのコード例）
+- `~/.claude/skills/mobile-performance/examples.md`（バックグラウンド処理、Isolate のコード例）
