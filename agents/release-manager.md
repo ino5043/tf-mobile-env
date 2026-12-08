@@ -546,3 +546,5 @@ jobs:
 - [Google Play Developer API](https://developers.google.com/android-publisher)
 - `~/.claude/rules/security.md`
 - `~/.claude/rules/reliability.md`
+- `~/.claude/skills/store-submission/store-guidelines.md`（ストアガイドラインの要点、リジェクト理由、提出前チェック）
+- `~/.claude/skills/mobile-security-patterns/examples.md`（難読化、リリース前のセキュリティ設定）

@@ -7,6 +7,8 @@ description: App Store and Google Play submission checklist with screenshot prep
 
 App Store (iOS) および Google Play (Android) へのアプリ提出を支援するスキル。チェックリスト、スクリーンショット仕様、メタデータテンプレート、自動化コマンドを提供する。
 
+ストアガイドラインの要点（App Store Review Guidelines、Google Play Developer Policy、よくあるリジェクト理由 Top 10、権限リクエストの実装、プライバシーポリシーの必須項目、Privacy Manifest、提出前・リリース後のチェックリスト）は、同じフォルダの `store-guidelines.md` にある。審査基準に照らして確認するときに読む。
+
 ---
 
 ## 1. 提出前チェックリスト

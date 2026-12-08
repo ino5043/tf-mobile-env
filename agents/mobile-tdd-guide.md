@@ -923,3 +923,4 @@ open coverage/html/index.html
 - [golden_toolkit Package](https://pub.dev/packages/golden_toolkit)
 - `~/.claude/rules/testing.md`
 - `~/.claude/rules/test-evidence.md`
+- `~/.claude/skills/mobile-testing-patterns/examples.md`（Unit / BLoC / Widget / Golden / Integration のテストコード例）

@@ -38,9 +38,25 @@ npm run install:env -- --project /path/to/mobile-project
 | カテゴリ | 数 | 内容 |
 |---------|---|------|
 | Agents | 5 | mobile-architect, ui-ux-reviewer, platform-bridge, release-manager, mobile-tdd-guide |
-| Rules | 8 | mobile-architecture, responsive-design, offline-first, mobile-security, accessibility, battery-performance, mobile-testing, store-guidelines |
-| Skills | 6 | store-submission, deeplink-setup, push-notification, state-management, ci-mobile, app-scaffold |
+| Rules | 7 | mobile-architecture, responsive-design, offline-first, mobile-security, accessibility, battery-performance, mobile-testing |
+| Skills | 13 | store-submission, deeplink-setup, push-notification, state-management, ci-mobile, app-scaffold, mobile-architecture-patterns, mobile-security-patterns, mobile-accessibility, mobile-offline-sync, mobile-testing-patterns, mobile-responsive-layout, mobile-performance |
 | Commands | 4 | /mobile-review, /store-check, /device-matrix, /mobile-tdd |
+
+ルールはプロジェクトの全セッションで常時読み込まれるため、原則・基準・チェックリストに絞っています（TFSE-014）。コード例は、対応するスキルの `examples.md` にあります。ルールの冒頭に、その場所が書かれています。
+
+| ルール | コード例のあるスキル |
+|--------|---------------------|
+| mobile-architecture | mobile-architecture-patterns |
+| mobile-security | mobile-security-patterns |
+| accessibility | mobile-accessibility |
+| offline-first | mobile-offline-sync |
+| mobile-testing | mobile-testing-patterns |
+| responsive-design | mobile-responsive-layout |
+| battery-performance | mobile-performance |
+
+ストアガイドラインは、リリース時にしか使わないためルールから外し、`store-submission` スキルの `store-guidelines.md` に置いています。
+
+ルールが指すコード例は `~/.claude/skills/` にあるため、`--project` だけでなく、`npm run install:env`（グローバル）も実行してください。
 
 ## Key Principles
 

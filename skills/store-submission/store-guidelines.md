@@ -1,6 +1,6 @@
-# Store Guidelines Rules
+# Store Guidelines 詳細
 
-App Store および Google Play のストアガイドライン準拠に関する必須ルール。リジェクトを回避し、スムーズな審査通過を実現する。
+App Store Review Guidelines と Google Play Developer Policy の要点、よくあるリジェクト理由、権限リクエスト、プライバシーポリシー、Privacy Manifest、提出前チェックの詳細。以前は常時読み込まれるルール（`store-guidelines`）だったが、リリース時にしか使わないため、このスキルに移した（TFSE-014）。
 
 ---
 
